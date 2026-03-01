@@ -1,5 +1,5 @@
 {
-  "name": "claude-agent-sdk",
+  "name": "node-claude-sdk",
   "version": "0.1.0",
   "description": "SDK wrapper around Claude Code CLI — use your local Max plan programmatically",
   "type": "module",

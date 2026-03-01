@@ -20,7 +20,7 @@ export class ClaudeTimeoutError extends Error {
 
 /**
  * Core: spawn a claude process using the bidirectional stream-json protocol
- * (matching the official claude-agent-sdk) and yield parsed messages.
+ * (matching the official Claude Code SDK protocol) and yield parsed messages.
  *
  * Protocol:
  *   1. spawn claude --input-format stream-json --output-format stream-json --verbose
