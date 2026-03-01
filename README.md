@@ -11,7 +11,7 @@ npm install node-claude-sdk
 Or from git:
 
 ```bash
-npm install git+ssh://git@github.com:YOUR_USER/node-claude-sdk.git
+npm install git+ssh://git@github.com:cellexec/node-claude-sdk.git
 ```
 
 ## Quick Start
