@@ -12,6 +12,30 @@ furnished to do so, subject to the following conditions:
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
 
+ADDITIONAL CONDITION — ANTHROPIC TERMS COMPLIANCE:
+
+The Software interacts with the Claude Code CLI and Anthropic's Claude
+services. Users of this Software must independently comply with all applicable
+Anthropic terms, including but not limited to:
+
+  - Anthropic Consumer Terms of Service
+    (https://www.anthropic.com/legal/consumer-terms)
+  - Claude Code Legal and Compliance Guidelines
+    (https://code.claude.com/docs/en/legal-and-compliance)
+  - Anthropic Usage Policy
+    (https://www.anthropic.com/legal/aup)
+
+In particular, consumer plan credentials (OAuth tokens from Free, Pro, or Max
+subscriptions) may only be used for personal, non-commercial purposes through
+official Anthropic interfaces. Incorporating this Software into any product or
+service that routes requests through consumer plan credentials on behalf of
+third parties is prohibited by Anthropic's terms. Developers building
+multi-user or commercial applications must use API key authentication under
+Anthropic's Commercial Terms of Service.
+
+The authors of this Software bear no responsibility for any user's violation
+of Anthropic's terms.
+
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE

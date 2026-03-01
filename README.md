@@ -77,6 +77,19 @@ Create a multi-turn conversation that maintains context across calls.
 - [Claude Code CLI](https://docs.anthropic.com/en/docs/claude-code) installed and authenticated
 - Node.js 18+
 
+## Important: Personal Use Only
+
+This SDK interacts with the Claude Code CLI using your local Claude subscription (Free, Pro, or Max). Under Anthropic's [Consumer Terms of Service](https://www.anthropic.com/legal/consumer-terms) and [Claude Code legal guidelines](https://code.claude.com/docs/en/legal-and-compliance):
+
+- Consumer plan credentials (OAuth tokens from Free/Pro/Max) are **exclusively for your own personal, non-commercial use** through official Anthropic interfaces.
+- You **must not** embed this SDK into software that routes requests through your consumer subscription on behalf of other users.
+- You **must not** share your account credentials or build services that let others access Claude through your plan.
+- If you need programmatic Claude access for a product or service, use the [Claude API](https://docs.anthropic.com/en/docs/api) with API key authentication under Anthropic's [Commercial Terms](https://www.anthropic.com/legal/commercial-terms).
+
+This SDK is intended for personal tooling, local automation, and private workflows — not for building or distributing multi-user applications.
+
+See Anthropic's [Usage Policy](https://www.anthropic.com/legal/aup) for the full list of prohibited activities.
+
 ## License
 
-MIT
+MIT — see [LICENSE](./LICENSE)
